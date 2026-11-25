@@ -1,0 +1,653 @@
+{
+  "C31": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C33": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C35": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C37": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C55": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C57": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C59": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C61": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM1885C1H101JA16D",
+        "lcsc": "C126543",
+        "mpn": "GCM1885C1H101JA16D"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM1885C1H101JA16D",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM1885C1H101JA16D.pdf",
+              "sha256": "a1a4db32cdc98f32ee190ed590022ba537decb2325c97f8e19367b38b87c47ff",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "9ce57b4783da778ffdf0bf703fe52ae03e8d42d1cb373e54663082d060ff1b06"
+  },
+  "C86": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C89": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C92": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C98": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C118": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C119": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C120": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C121": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C122": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C123": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C124": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "GCM21BR71H105KA03L",
+        "lcsc": "C126592",
+        "mpn": "GCM21BR71H105KA03L"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "GCM21BR71H105KA03L",
+              "fact": "DC rated voltage",
+              "path": "materials/GCM21BR71H105KA03L.pdf",
+              "sha256": "43bc6390ae57d7455a564249248dcad06f7065aaa97e856bec064876b52a4ee3",
+              "page": 2
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "802d580d3a7545f7b5fe7fd1ee14dbfc7d8ea9e01df50e3fc5c73cfb2d229757"
+  },
+  "C95": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "C0603C102J5GACTU",
+        "lcsc": "C2181873",
+        "mpn": "C0603C102J5GACTU"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "C0603C102J5GACTU",
+              "fact": "Rated DC voltage",
+              "path": "materials/C0603C102J5GACTU.pdf",
+              "sha256": "0c6c86c25d015f6253b1e9bf6b7bb0466fd45bb3e0b45ecf71cda3dfb9d22d05",
+              "page": 1
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "2516195eb0ab6f866465238b8b28e5337c37210857fc0efad6e1e55e42edef6a"
+  },
+  "C96": {
+    "record": {
+      "schema": "agent-ee.passive-rating-binding/1",
+      "part": {
+        "id": "C0603C102J5GACTU",
+        "lcsc": "C2181873",
+        "mpn": "C0603C102J5GACTU"
+      },
+      "ratings": {
+        "Voltage": {
+          "value": "50V",
+          "si": "50",
+          "unit": "V",
+          "sources": [
+            {
+              "kind": "datasheet",
+              "id": "C0603C102J5GACTU",
+              "fact": "Rated DC voltage",
+              "path": "materials/C0603C102J5GACTU.pdf",
+              "sha256": "0c6c86c25d015f6253b1e9bf6b7bb0466fd45bb3e0b45ecf71cda3dfb9d22d05",
+              "page": 1
+            }
+          ]
+        }
+      },
+      "limitations": [
+        "Rated value from the cited source only; no derating, applied stress, effective capacitance, temperature suitability, ordering-suffix correspondence or engineering acceptance is established."
+      ]
+    },
+    "record_sha256": "2516195eb0ab6f866465238b8b28e5337c37210857fc0efad6e1e55e42edef6a"
+  }
+}

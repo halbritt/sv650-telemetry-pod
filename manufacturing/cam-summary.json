@@ -1,0 +1,41 @@
+{
+  "board_sha256": "ecebfa52192a63802704c5ea32a3cfdf6da6cf5540f6f9c376f529f2e99a3caf",
+  "plots": 13,
+  "drill_files": [
+    "telemetry-pod-NPTH.drl",
+    "telemetry-pod-PTH.drl"
+  ],
+  "bom_rows": 93,
+  "placements": 304,
+  "hand_fit": {
+    "J1": "1-776163-1",
+    "J2": "132134"
+  },
+  "unpopulated_copper_features": [
+    "JP1",
+    "JP2",
+    "JP3",
+    "JP4",
+    "JP5",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "TP6"
+  ],
+  "netlist_equal": true,
+  "erc_ignored_project_checks": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+  ],
+  "via_treatment": "Epoxy-filled and copper-capped on both 0.300 mm plated drill tools, T1 and T2.",
+  "hole_counts": {
+    "routing via": 658,
+    "thermal via": 44,
+    "connector contact": 40,
+    "mechanical": 6
+  }
+}

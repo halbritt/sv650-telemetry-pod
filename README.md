@@ -1,0 +1,9 @@
+# SV650 telemetry pod
+
+This repository holds the routed six-layer, 90 × 110 mm telemetry PCB for the 2007 Suzuki SV650. Open [the KiCad project](project/telemetry-pod.kicad_pro) in KiCad 10 with its standard 3D model libraries installed.
+
+[Top render](mechanical/renders/telemetry-pod-top.png) · [Bottom render](mechanical/renders/telemetry-pod-bottom.png) · [Design report](https://artifact.harm.org/j8d0ph/sv650-telemetry-design.html)
+
+The [prototype order files](manufacturing/telemetry-pod-order-files.zip) contain the CAM archive, assembly BOM and placement list. The two-board assembly BOM uses alternate parts at D3 and R27. The AMPSEAL and SMA connectors are hand-fitted. See the [assembly notes](manufacturing/assembly/two-prototype-build/README.md) and the [fabrication notes](manufacturing/FABRICATION-NOTES.txt).
+
+KiCad reported zero open connections and zero design-rule violations on the saved board. Supplier placement review and physical prototype testing are pending.
