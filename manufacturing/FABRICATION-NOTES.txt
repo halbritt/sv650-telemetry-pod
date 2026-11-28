@@ -2,7 +2,7 @@ SV650 telemetry pod | Six-layer board | Drill and assembly instructions
 
 Use the supplied Gerber job and both Excellon files in millimetres, with the same origin for all files. Use the six-layer JLC06161H-7628 stack specified for the RF feed. The assembly package includes top- and bottom-side component placements.
 
-Epoxy-fill, planarize and copper-cap all 702 plated 0.300 mm vias. Both T1 (658 routing vias) and T2 (44 footprint thermal vias) in telemetry-pod-PTH.drl require this treatment. T2 contains twelve vias at ESP32 U1 terminal 41 and eight each at U5, U6, U7 and U12 terminal 9. Sixteen of the latter holes intersect the plotted top paste openings. Confirm copper-capped solderable surfaces at those sites. The hole schedule uses the Excellon X and Y signs and origin.
+Epoxy-fill, planarize and copper-cap all 714 plated 0.300 mm vias. Both T1 (662 routing vias) and T2 (52 footprint thermal vias) in telemetry-pod-PTH.drl require this treatment. T2 contains twelve vias at ESP32 U1 terminal 41 and eight each at U5, U6, U7, U12 and U33 terminal 9. Several thermal holes intersect the plotted top paste openings. Confirm copper-capped solderable surfaces at those sites. The hole schedule uses the Excellon X and Y signs and origin.
 
 Keep all 40 connector bores open and plated. In the plated file T3 is the 1.500 mm J2 center contact, T4 the four 1.700 mm J2 shield contacts, and T5 the 35 1.750 mm J1 contacts. Keep the two 2.850 mm alignment holes and four 3.200 mm mounting holes in the non-plated file open and unplated.
 

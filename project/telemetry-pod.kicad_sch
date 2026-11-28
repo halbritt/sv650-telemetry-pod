@@ -14213,7 +14213,7 @@
 		)
 		(uuid "21cf275f-571d-5a9c-8df6-606d2098d162")
 	)
-	(label "POD_5V_SENSOR"
+	(label "AUX_5V_PRE"
 		(at 124.46 317.5 180)
 		(effects
 			(font
@@ -16473,7 +16473,7 @@
 		)
 		(uuid "7d75c95b-00f6-5de7-856f-0c68d2d5c71e")
 	)
-	(label "POD_5V_SENSOR"
+	(label "AUX_5V_PRE"
 		(at 66.04 327.66 270)
 		(effects
 			(font
@@ -64939,5 +64939,546 @@
 			(justify left bottom)
 		)
 		(uuid "5e600298-06a2-5044-8254-64c477a2f138")
+	)
+	(symbol
+		(lib_id "PodPower:TPS7B4253QDDARQ1")
+		(at 144.78 742.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a47c0ae-41c9-43da-90cb-05b1d1de95ed")
+		(property "Reference" "U33"
+			(at 144.78 732.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS7B4253QDDARQ1"
+			(at 144.78 730.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PodPower:DDA0008J_C02"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7b4253-q1.pdf"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C129339"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARAM_Datasheet" "{\"schema\":\"agent-ee.datasheet-binding/1\",\"sha256\":\"a045677f8bb2b173e62689f5a7998a3c4afb7b1b9949a1d0e82e67803771b37a\",\"url\":\"https://www.ti.com/lit/ds/symlink/tps7b4253-q1.pdf\"}"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Partnumber" "TPS7B4253QDDARQ1"
+			(at 144.78 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79e447f5-77e7-456b-a0bd-89b0910291ea")
+		)
+		(pin "2"
+			(uuid "fb5320ae-c0a6-4eff-ba7a-624edb4aefa3")
+		)
+		(pin "3"
+			(uuid "62e23789-d4bc-4a6d-9038-78117b720bfc")
+		)
+		(pin "4"
+			(uuid "2a6911fc-86b9-4cf7-aa78-af5578b818a7")
+		)
+		(pin "5"
+			(uuid "0ce4386d-26f4-47dc-95a4-c3bdc035a8ac")
+		)
+		(pin "6"
+			(uuid "4c580c1a-ff2f-4dca-8032-c35e303e2819")
+		)
+		(pin "7"
+			(uuid "29f284e7-270f-46ba-bdd0-27de36d20b33")
+		)
+		(pin "8"
+			(uuid "37549699-4220-4e6e-a7d7-3146502f2738")
+		)
+		(pin "9"
+			(uuid "ea169f05-42f6-43bd-a008-40cc3a599b61")
+		)
+		(instances
+			(project "telemetry-pod"
+				(path "/4a00c72c-6a3d-574d-b101-c4f5a570db89"
+					(reference "U33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 91.44 742.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9bcfe10-20cb-4c1a-8c1d-1617262c35cc")
+		(property "Reference" "C134"
+			(at 97.0915 741.934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1 uF/16 V"
+			(at 100.5205 743.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 92.4052 746.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4fb65a6126b9f2a326f0af53083e3e4f.pdf?productCode=C76706"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AGENT_EE_Ratings" "{\"ratings\":{\"Voltage\":\"16V\"},\"record_sha256\":\"4383956ecd3de96fcee1f87f162d273b213780dd6a2712de9ac568f5a83fbbc6\",\"schema\":\"agent-ee.passive-rating-binding/1\"}"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C76706"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARAM_Datasheet" "{\"schema\":\"agent-ee.datasheet-binding/1\",\"sha256\":\"ff9b0a373980f01928802dd577ef6ccc96176e5223d34766228b417ca1bf9592\",\"url\":\"https://datasheet.lcsc.com/datasheet/pdf/4fb65a6126b9f2a326f0af53083e3e4f.pdf?productCode=C76706\"}"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Partnumber" "CGA3E1X7R1C105KT0Y0N"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 91.44 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "215fb6a2-c599-450e-8e61-1a00d9abb23b")
+		)
+		(pin "2"
+			(uuid "3223588a-29d5-4ffd-91ab-183c32530b5b")
+		)
+		(instances
+			(project "telemetry-pod"
+				(path "/4a00c72c-6a3d-574d-b101-c4f5a570db89"
+					(reference "C134")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 215.9 742.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5cc4f59c-da2c-426c-87c1-1fdf5e4a756b")
+		(property "Reference" "C135"
+			(at 221.5515 741.934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22 uF/25 V"
+			(at 225.552 743.966 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 216.8652 746.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4fb65a6126b9f2a326f0af53083e3e4f.pdf?productCode=C76706"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AGENT_EE_Ratings" "{\"ratings\":{\"Voltage\":\"25V\"},\"record_sha256\":\"d62d2fa153300f78aedf7365fc464251a4ef70467f25e9587f748b81d2ad5bd4\",\"schema\":\"agent-ee.passive-rating-binding/1\"}"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C694521"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PARAM_Datasheet" "{\"schema\":\"agent-ee.datasheet-binding/1\",\"sha256\":\"ff9b0a373980f01928802dd577ef6ccc96176e5223d34766228b417ca1bf9592\",\"url\":\"https://datasheet.lcsc.com/datasheet/pdf/4fb65a6126b9f2a326f0af53083e3e4f.pdf?productCode=C76706\"}"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Partnumber" "CGA6P3X7R1E226MT000N"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 215.9 742.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba316bf0-3c6e-43ae-b367-59abc2e335d3")
+		)
+		(pin "2"
+			(uuid "1fc9ee00-c922-427e-8fe1-bfbe57ce7af5")
+		)
+		(instances
+			(project "telemetry-pod"
+				(path "/4a00c72c-6a3d-574d-b101-c4f5a570db89"
+					(reference "C135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 154.94 740.41)
+		(uuid "bab261aa-7d78-4686-b277-532279dfd5a0")
+	)
+	(no_connect
+		(at 134.62 740.41)
+		(uuid "027aaaf5-a795-4261-90ad-d896d42fe0d5")
+	)
+	(label "GND"
+		(at 154.94 745.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "878e9bf5-969f-4e18-a125-926d284b8179")
+	)
+	(label "PRE_6V3"
+		(at 154.94 742.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bf82854-6ce8-4841-94b2-305b4845dc6f")
+	)
+	(label "AUX_5V_PRE"
+		(at 134.62 745.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "450e8426-55fc-4861-b349-58032e8b3c0e")
+	)
+	(label "SETPOINT_5V"
+		(at 134.62 748.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0122213b-bf35-4807-ace1-44ce5dc089fe")
+	)
+	(label "GND"
+		(at 154.94 737.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8d8d90d-19ee-4c54-9f5f-7c73e88c8a0a")
+	)
+	(label "AUX_5V_PRE"
+		(at 134.62 737.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa71a366-ffd4-439a-a767-159c7f37106c")
+	)
+	(label "GND"
+		(at 134.62 742.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "39e01812-f17d-4b15-ba52-53cdbf52e6c8")
+	)
+	(label "PRE_6V3"
+		(at 91.44 739.14 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2dafe2d5-a3d7-41a8-9d88-eaef3476b524")
+	)
+	(label "GND"
+		(at 91.44 746.76 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16c880b3-1759-4cff-958d-39e84e86dd0e")
+	)
+	(label "AUX_5V_PRE"
+		(at 215.9 739.14 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f07429f-60c4-4d78-8527-0fcf9c43fd6f")
+	)
+	(label "GND"
+		(at 215.9 746.76 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e2af20e-699d-4f2d-974a-c1c888f4c845")
 	)
 )

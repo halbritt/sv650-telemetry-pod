@@ -7,3 +7,5 @@ This repository holds the routed six-layer, 90 × 110 mm telemetry PCB for the 2
 The [prototype order files](manufacturing/telemetry-pod-order-files.zip) contain the CAM archive, assembly BOM and placement list. The two-board assembly BOM uses alternate parts at D3 and R27. The AMPSEAL and SMA connectors are hand-fitted. See the [assembly notes](manufacturing/assembly/two-prototype-build/README.md) and the [fabrication notes](manufacturing/FABRICATION-NOTES.txt).
 
 KiCad reported zero open connections and zero design-rule violations on the saved board. Supplier placement review and physical prototype testing are pending.
+
+The [auxiliary power revision](POWER-REVISION.md) describes the dedicated 300 mA tracker, updated voltage-drop estimates and fault test. It supersedes the shared sensor/AUX supply shown in the earlier design report.
