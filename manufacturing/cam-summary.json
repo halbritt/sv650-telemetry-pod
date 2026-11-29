@@ -1,5 +1,5 @@
 {
-  "board_sha256": "f2f25a525f4ef7a1e1e9008b55c308c47bb2be9c97666f08c728ec93a18e2d30",
+  "board_sha256": "1a8996c9fa50a4d7a01657ddd2e65facb293dddb808bf96dd6dd0758c65d5e4b",
   "plots": 13,
   "drill_files": [
     "telemetry-pod-NPTH.drl",
@@ -33,7 +33,7 @@
   ],
   "via_treatment": "Epoxy-filled and copper-capped on both 0.300 mm plated drill tools, T1 and T2.",
   "hole_counts": {
-    "routing via": 662,
+    "routing via": 663,
     "thermal via": 52,
     "connector contact": 40,
     "mechanical": 6
