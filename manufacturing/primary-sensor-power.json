@@ -1,5 +1,5 @@
 {
-  "board_sha256": "1a8996c9fa50a4d7a01657ddd2e65facb293dddb808bf96dd6dd0758c65d5e4b",
+  "board_sha256": "742ebf6959cf55f83e0f2a13534f6f11710596d760c4224c177b5fb6cd343697",
   "temperatures_C": [
     20,
     100
@@ -2415,7 +2415,7 @@
     }
   ],
   "scenario": {
-    "fixed_endpoint_error_mV": 18.865088200528003,
+    "fixed_endpoint_error_mV": 12.240088200528,
     "temperature_scale": 1.3144,
     "paired_mesh_estimates": [
       [
@@ -2425,8 +2425,8 @@
           "worst_sensor_port": "J1.5",
           "feed_mV": 14.732232099988002,
           "ground_mV_per_amp": 3.7729904576,
-          "headroom_mV": 16.402679699483997,
-          "margin_at_2A_mV": 8.856698784283996
+          "headroom_mV": 23.027679699483997,
+          "margin_at_2A_mV": 15.481698784283996
         },
         {
           "test_port": "J1.5",
@@ -2434,8 +2434,8 @@
           "worst_sensor_port": "J1.5",
           "feed_mV": 14.739529479230402,
           "ground_mV_per_amp": 3.8808014888,
-          "headroom_mV": 16.395382320241595,
-          "margin_at_2A_mV": 8.633779342641596
+          "headroom_mV": 23.0203823202416,
+          "margin_at_2A_mV": 15.2587793426416
         }
       ],
       [
@@ -2445,8 +2445,8 @@
           "worst_sensor_port": "J1.8",
           "feed_mV": 18.004123330388,
           "ground_mV_per_amp": 3.9129569704,
-          "headroom_mV": 13.130788469083996,
-          "margin_at_2A_mV": 5.304874528283996
+          "headroom_mV": 19.755788469084,
+          "margin_at_2A_mV": 11.929874528284
         },
         {
           "test_port": "J1.8",
@@ -2454,8 +2454,8 @@
           "worst_sensor_port": "J1.8",
           "feed_mV": 18.017801332990402,
           "ground_mV_per_amp": 4.0170206472,
-          "headroom_mV": 13.117110466481595,
-          "margin_at_2A_mV": 5.083069172081595
+          "headroom_mV": 19.7421104664816,
+          "margin_at_2A_mV": 11.708069172081599
         }
       ],
       [
@@ -2465,8 +2465,8 @@
           "worst_sensor_port": "J1.11",
           "feed_mV": 21.657620106708,
           "ground_mV_per_amp": 4.0251738704,
-          "headroom_mV": 9.477291692763998,
-          "margin_at_2A_mV": 1.4269439519639988
+          "headroom_mV": 16.102291692764002,
+          "margin_at_2A_mV": 8.051943951964002
         },
         {
           "test_port": "J1.11",
@@ -2474,8 +2474,8 @@
           "worst_sensor_port": "J1.11",
           "feed_mV": 21.672144320030405,
           "ground_mV_per_amp": 4.137164693600001,
-          "headroom_mV": 9.462767479441592,
-          "margin_at_2A_mV": 1.18843809224159
+          "headroom_mV": 16.087767479441595,
+          "margin_at_2A_mV": 7.813438092241594
         }
       ],
       [
@@ -2485,8 +2485,8 @@
           "worst_sensor_port": "J1.5",
           "feed_mV": 11.959984793108003,
           "ground_mV_per_amp": 3.7608059696000007,
-          "headroom_mV": 19.174927006363994,
-          "margin_at_2A_mV": 11.653315067163993
+          "headroom_mV": 25.799927006363998,
+          "margin_at_2A_mV": 18.278315067163994
         },
         {
           "test_port": "J1.14",
@@ -2494,10 +2494,11 @@
           "worst_sensor_port": "J1.5",
           "feed_mV": 11.9716704281904,
           "ground_mV_per_amp": 3.8677376671999997,
-          "headroom_mV": 19.163241371281597,
-          "margin_at_2A_mV": 11.427766036881597
+          "headroom_mV": 25.7882413712816,
+          "margin_at_2A_mV": 18.0527660368816
         }
       ]
-    ]
+    ],
+    "reference_mpn": "REF5050IDR"
   }
 }

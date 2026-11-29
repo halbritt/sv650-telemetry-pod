@@ -1,5 +1,5 @@
 {
-  "board_sha256": "1a8996c9fa50a4d7a01657ddd2e65facb293dddb808bf96dd6dd0758c65d5e4b",
+  "board_sha256": "742ebf6959cf55f83e0f2a13534f6f11710596d760c4224c177b5fb6cd343697",
   "plots": 13,
   "drill_files": [
     "telemetry-pod-NPTH.drl",

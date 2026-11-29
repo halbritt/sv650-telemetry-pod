@@ -8557,7 +8557,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Reference_Voltage:REF5050AD"
+		(symbol "Reference_Voltage:REF5050ID"
 			(pin_names
 				(offset 0.254)
 			)
@@ -8577,7 +8577,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "REF5050AD"
+			(property "Value" "REF5050ID"
 				(at -1.27 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8601,7 +8601,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref50.pdf"
 				(at -1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8613,7 +8613,7 @@
 					)
 				)
 			)
-			(property "Description" "5V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
+			(property "Description" "5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8646,7 +8646,7 @@
 					)
 				)
 			)
-			(symbol "REF5050AD_0_1"
+			(symbol "REF5050ID_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -8659,7 +8659,7 @@
 					)
 				)
 			)
-			(symbol "REF5050AD_1_1"
+			(symbol "REF5050ID_1_1"
 				(pin no_connect line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -46838,7 +46838,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reference_Voltage:REF5050AD")
+		(lib_id "Reference_Voltage:REF5050ID")
 		(at 474.98 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -46859,7 +46859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "REF5050AIDR"
+		(property "Value" "REF5050IDR"
 			(at 473.71 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46895,7 +46895,7 @@
 				)
 			)
 		)
-		(property "Description" "5V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
+		(property "Description" "5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8"
 			(at 474.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -46906,7 +46906,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27804"
+		(property "LCSC" "C24696"
 			(at 474.98 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -46939,7 +46939,7 @@
 				)
 			)
 		)
-		(property "Partnumber" "REF5050AIDR"
+		(property "Partnumber" "REF5050IDR"
 			(at 474.98 43.18 0)
 			(hide yes)
 			(show_name no)
