@@ -1,0 +1,14 @@
+{
+  "populated_reference_count": 309,
+  "envelope_mm": [
+    -24.0,
+    128.0,
+    -132.3,
+    28.0,
+    -24.0,
+    46.0
+  ],
+  "closure_screws": 12,
+  "closure_nuts": 12,
+  "sha256": "d32b25bac18cc4477d986ee1ce3719543922e9750c036f68e8cfb63f74a34a5d"
+}

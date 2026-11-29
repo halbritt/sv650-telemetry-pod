@@ -1,0 +1,1 @@
+Run with Python 3.12, CadQuery 2.8.0, NumPy and SciPy. From this source directory run python enclosure.py .. and python gasket.py .. . The generator reads ../../panel-local.step (the panel model in the mechanical directory). STEP units are millimeters. Inspect the generated polymer pieces in assembled-enclosure.step.

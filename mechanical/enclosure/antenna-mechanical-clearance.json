@@ -1,0 +1,35 @@
+{
+  "antenna_box_mm": [
+    63.5,
+    81.5,
+    -0.75,
+    6.25,
+    1.48,
+    4.7
+  ],
+  "distances_mm": {
+    "coax": 22.96,
+    "H1": 57.339,
+    "H3": 102.259,
+    "H4": 117.762,
+    "flange0": 121.752,
+    "flange1": 106.847,
+    "flange2": 99.472,
+    "flange3": 98.912,
+    "flange4": 103.551,
+    "flange5": 125.3,
+    "flange6": 110.783,
+    "flange7": 103.507,
+    "flange8": 102.932,
+    "flange9": 107.56,
+    "flange10": 124.08,
+    "flange11": 103.835,
+    "foot0": 112.619,
+    "foot1": 77.604,
+    "foot2": 88.985,
+    "foot3": 37.753,
+    "bridge0": 93.611,
+    "bridge1": 70.07
+  },
+  "limitations": "Cowl, vehicle bracket, external cables and mating harness are outside the modeled assembly."
+}

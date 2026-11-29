@@ -1,0 +1,36 @@
+{
+  "ring": "ORS-metric-106x2-NBR70",
+  "cases": 256,
+  "dimensions_mm": {
+    "groove_width_tolerance": 0.06,
+    "groove_depth_tolerance": 0.03,
+    "centerline_tolerance": 0.1,
+    "root_radius_max": 0.12,
+    "post_assembly_flange_gap_max": 0.06,
+    "ring_id_tolerance": 0.9,
+    "ring_cs_tolerance": 0.09
+  },
+  "stretch_percent": [
+    0.96,
+    3.17
+  ],
+  "compression_percent": [
+    15.44,
+    29.33
+  ],
+  "groove_fill_percent": [
+    61.16,
+    84.49
+  ],
+  "ambient_pressure_kPa": 101.325,
+  "temperature_only_pressure_kPa": [
+    -13.825686508613325,
+    22.46674057649667
+  ],
+  "projected_area_mm2": 6601.061929829747,
+  "temperature_only_flange_force_N": [
+    -91.26421286576817,
+    148.30434590687338
+  ],
+  "limitation": "Estimated gland geometry at room temperature. The clamped flange gap, compound expansion, compression set and shell compliance need measurement."
+}

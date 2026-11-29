@@ -1,0 +1,72 @@
+{
+  "occurrences": 310,
+  "fitted": 309,
+  "static": [
+    [
+      "J1",
+      "carrier",
+      254.49217
+    ]
+  ],
+  "hardware": [],
+  "insertion": [],
+  "hardware_bbox_model": true,
+  "header_insertion": {
+    "rigid_nose_swept_panel_overlap_mm3": 8.826878752700374,
+    "nominal_flange_gasket_interference_mm": 0.75
+  },
+  "pcb_fastener_to_AMPSEAL_mm": {
+    "H3": 1.29,
+    "H4": 1.29
+  },
+  "input_sha256": {
+    "board-complete.step": "3c21414edf9dc2d7b8d3c7edc0ce4a75bf8f9b6e7eb4221197dc8925ae474992",
+    "sleeve.step": "0af1583277ad4c84f1f10f4e2193701bfb65f67cc0b4c79fb9c5b7231a588c1a",
+    "front-carrier.step": "d53f972f451d12dea52f9f40099e07a414c8d7e793703490b9b2436814307fb2",
+    "coax-bridge.step": "00f94edf7054dda0d54dfb59efe1903b020d2910bddebca314c3671b281f781a",
+    "coax-clearance.step": "33fd2320c46a9414484b2334ffb83a5557c29965f2434fcde8fe30550169e917",
+    "pcb-spacer-tap-M2_5.step": "aef40c6778f349eb0bf91e57ae2113083afa4fedd5a508ee8f13b64db4e100f2"
+  },
+  "coax_nearest_mm": [
+    [
+      8.0306,
+      "U3"
+    ],
+    [
+      8.3262,
+      "U1"
+    ],
+    [
+      10.5448,
+      "C18"
+    ],
+    [
+      11.05,
+      "J1"
+    ]
+  ],
+  "bridge_nearest_mm": [
+    [
+      5.0922,
+      "L1"
+    ]
+  ],
+  "sleeve_nearest_mm": [
+    [
+      4.6606,
+      "J1"
+    ],
+    [
+      7.8584,
+      "J3"
+    ],
+    [
+      9.2294,
+      "J2"
+    ],
+    [
+      9.415,
+      "C45"
+    ]
+  ]
+}
