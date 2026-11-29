@@ -5,3 +5,5 @@ The original KiCad design and nominal BOM specify Nexperia PESD5V0C1BLS-QYL at D
 Six-layer JLC06161H-7628, nominal 1.6 mm, ENIG, outer 1 oz and inner 0.5 oz, epoxy-filled/capped 0.3 mm vias. Follow the 50 ohm drawing inside the CAM ZIP and the drill treatment CSV. Keep connector and mounting holes open. Request review of production files and parts placement before manufacture. Remove panel rails for installation. Refer to the HTML report for the supplier sign-in status and outstanding prototype tests.
 
 The CPL uses the package centers of U16, U18 and U19. All 307 assembly coordinates and sides agree with the native board position export. Retain the supplied rotations for supplier preview.
+
+At 05:24 UTC on 29 November 2026 the JLCPCB public parts catalog returned the specified manufacturer part number and sufficient quantity for all 79 distinct assembly IDs (614 placements across two boards). [Per-part availability](component-availability.csv) includes the retrieval time and SHA-256 for each [catalog response](catalog-responses.zip). The count covers placed units. The assembler determines feeder attrition and confirms inventory at order time.
