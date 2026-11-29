@@ -124,6 +124,11 @@ int main(int argc,char **argv){
     if(now%5000==0){
         pod_event_t a={.type=POD_ANALOG,.time_us=now,.length=16};
         for(int i=0;i<4;i++)put16(a.data+2*i,2048);
+        // Hold an in-tolerance released front brake and full-scale rear brake for alternating seconds.
+        if ((now / 1000000) % 2 == 0) {
+            put16(a.data+4,393);
+            put16(a.data+6,3703);
+        }
         pod_tx_analog(&a);
     }
     if(now%40000==0){

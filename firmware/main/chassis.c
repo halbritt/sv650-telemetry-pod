@@ -45,8 +45,9 @@ bool brake_frame(const pod_event_t *a,const motion_output_t *m,uint8_t out[8])
     if(!(m->flags&MOTION_VALID) || a->type!=POD_ANALOG || a->length!=16 || (a->flags&12))return false;
     for(int i=0;i<2;i++){
         int count=adc_count(a,i+2);
-        // 2:1 AFE and 2.5 V reference: 0.5 and 4.5 V land at 409.6 and 3686.4 codes.
-        if(count<409 || count>3687)return false;
+        // Allow endpoint tolerance before clipping to the CAN pressure range.
+        // With the 2:1 input divider and 2.5 V ADC reference, 0.400–4.700 V admits codes 328–3850.
+        if(count<328 || count>3850)return false;
         float bar100=(count-409.6f)*(10000.0f/3276.8f);
         word(out+2*i,lroundf(fmaxf(0,fminf(10000,bar100))));
     }

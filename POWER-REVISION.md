@@ -12,7 +12,7 @@ The auxiliary feed uses the inner distribution layer and back copper. The revisi
 
 ## Primary sensor voltage at the AMPSEAL
 
-The four primary ports share U6 and a total external allocation of 200 mA. The brake-sensor interface specifies 0–100 bar and a 0.5–4.5 V signal. An installed transducer part number and its maximum current remain unspecified, so the calculation retains the full allocation. The requirement is 4.950–5.050 V. Measure each supply against its own return. J1-11 to J1-13, the front brake transducer, has the least modeled DC margin.
+The four primary ports share U6 and a total external allocation of 200 mA. The brake-sensor interface specifies 0–100 bar and a 0.5–4.5 V signal. The fitted transducer is unknown. The four-port envelope below retains the full allocation. The brake-transducer load case at the end of this note applies a specific candidate’s current rating. The requirement is 4.950–5.050 V. Measure each supply against its own return. J1-11 to J1-13, the front brake transducer, has the least modeled DC margin.
 
 | Sensor | Supply / return | Maximum modeled feed drop at 100 °C | Ground sensitivity at 100 °C | Remaining low-side margin in the 2 A ground-current scenario |
 | --- | --- | ---: | ---: | ---: |
@@ -30,3 +30,17 @@ The ground calculation evaluates each sensor return relative to U11 pin 4. It al
 The former REF5050AIDR had a 0.1% initial specification and an 8 ppm/°C maximum temperature coefficient. The high grade uses 0.05% and 3 ppm/°C, recovering 6.625 mV without changing the land pattern or copper. At J1-11 the modeled lower bound is 4.9578 V under those assumptions. The 7.81 mV remaining is smaller than the drop from an additional 40 mΩ at 200 mA. Connector and harness resistance, production copper variation, reference hysteresis and aging, ripple, and transients require measurement. The table covers PCB pad voltages. Measure at the mated sensor as well to establish the installed voltage.
 
 During bring-up, use a current-limited electronic load or dummy resistor. Record J1-11 to J1-13 first at no load, then 200 mA with the other primary ports unloaded. Repeat with 50 mA on each and at 9 V and 16 V input, with the logger and radios working. Record U11 pin 6 against U11 pin 4, U6 output against pin 4 of U11, the connector pair, and the mating harness end. Probe DC with a calibrated meter and ripple with a short ground connection or differential probe. Repeat hot within component ratings. The prototype passes this voltage requirement only when the measured uncertainty interval lies within 4.950–5.050 V over the declared operating conditions.
+
+## Brake transducer and loom load case
+
+The Variohm 100 bar candidate in the [harness guide](harness-assembly.md#front-and-rear-brake-pressure) limits the current on either brake branch to 11 mA in the model. The fork and shock can still draw the balance of the 200 mA external allocation. For each port, sum the four transfer resistances in [the released copper model](manufacturing/primary-sensor-power.json) times their respective currents. To maximize the drop, allocate current to the largest transfer coefficient first, subject to the two brake caps and the shared limit. Add the existing 1 mA on-board branch bound. The front brake worst case on the finer mesh allocates 11 mA to the front brake and 189 mA to the shock. This includes the effect of other sensors on the common trace.
+
+| 100 °C copper, 2 A ground-transfer case | Front brake | Rear brake |
+|---|---:|---:|
+| Maximum feed drop to the J1 pad | 18.20 mV | 11.97 mV |
+| Ground shift allowance | 8.27 mV | 7.74 mV |
+| Reference, tracking and setpoint allowance | 12.24 mV | 12.24 mV |
+| Loom loss, 11 mA × 0.20 Ω | 2.20 mV | 2.20 mV |
+| Modeled sensor-end minimum | 4.9591 V | 4.9659 V |
+
+The table uses the more conservative result of the two released meshes and sums the worst terms independently. For the upper side, ignoring the beneficial positive feed drop gives at most 5.0206 V and 5.0200 V respectively under the same assumptions. The front has about 9.1 mV left for unmodeled effects at the low end. The 39 mΩ result in the [copper review](https://artifact.harm.org/0gxgdc/index.html) still applies to a generic 200 mA front load at the stated ground-current corner. It does not describe the loom allowance for an 11 mA transducer. The substrate, harness and installed sensor have not been measured.

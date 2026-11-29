@@ -67,6 +67,12 @@ int main(int argc,char **argv)
     put(a.data,2000);put(a.data+2,2000);put(a.data+4,2048);put(a.data+6,409);
     assert(!travel_frame(&c,&a,b));a.time_us+=5000;assert(travel_frame(&c,&a,b) && s16(b)==6500 && s16(b+2)==3500);
     assert(brake_frame(&a,&m,b) && s16(b)==5000 && s16(b+2)==0 && s16(b+4)==3500 && s16(b+6)==-550);
+    // Both soft endpoints clip to the wire range. A code beyond either fault limit rejects the frame.
+    put(a.data+4,328);put(a.data+6,3850);
+    assert(brake_frame(&a,&m,b) && s16(b)==0 && s16(b+2)==10000 && s16(b+4)==3500 && s16(b+6)==-550);
+    put(a.data+4,327);assert(!brake_frame(&a,&m,b));
+    put(a.data+4,2048);put(a.data+6,3851);assert(!brake_frame(&a,&m,b));
+    put(a.data+6,409);
     a.flags=4;assert(!brake_frame(&a,&m,b));a.flags=0;put(a.data+4,100);assert(!brake_frame(&a,&m,b));
     a.flags=1;assert(!travel_frame(&c,&a,b));a.flags=0;a.time_us+=5000;assert(!travel_frame(&c,&a,b));
     uint8_t pvt[92]={0};pvt[20]=3;pvt[21]=1;pvt[23]=12;
