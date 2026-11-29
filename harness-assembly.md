@@ -17,4 +17,9 @@ Manufacturer sources: [housing](https://www.te.com/en/product-776164-1.html), [l
 
 ## Wheel pickups
 
-Use J1-23 supply, J1-24 signal and J1-25 return for the front pickup. Use J1-26 supply, J1-27 signal and J1-28 return for the rear. The board supplies each pickup independently at nominal 6.3 V and provides the open-collector pull-up. Identify sensor leads from the selected part's drawing. The ZF GS100502 candidate has brown supply, black output and blue ground per the manufacturer's wiring diagram. Confirm lead markings before assembly. Record actual pulses per full rotation and loaded rollout for each wheel using the wheel calibration procedure in firmware/README.md. The supplied speed decoder accepts those four measurements.
+Use J1-23 supply, J1-24 signal and J1-25 return for the front pickup. Use J1-26 supply, J1-27 signal and J1-28 return for the rear. The board supplies each pickup independently at nominal 6.3 V and provides the open-collector pull-up. Identify sensor leads from the selected part's drawing. The ZF GS100502 candidate has brown supply, black output and blue ground per the manufacturer's wiring diagram. Confirm lead markings before assembly. Record actual pulses per full rotation and loaded rollout for each wheel using the wheel calibration procedure in the [firmware guide](firmware/README.md). The supplied speed decoder accepts those four measurements.
+
+
+## GNSS antenna
+
+J2 supplies an active antenna over the SMA center contact when the NEO-M9N asserts LNA_EN. The nominal supply is 3.3 V. The 10 Ω series resistor drops 0.20 V at 20 mA before cable and switch losses. U10 limits a short to 75 mA typical (50–100 mA under TI’s stated test conditions). Its fault output has a pull-up and no connection to the MCU. J2’s shield is the return. Select an antenna whose operating voltage includes the voltage at its end of the cable. [TI switch datasheet, electrical characteristics](https://www.ti.com/lit/ds/symlink/tps2553-q1.pdf)

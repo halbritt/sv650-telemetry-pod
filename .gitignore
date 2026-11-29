@@ -3,3 +3,7 @@
 *.kicad_sch-bak
 *-backups/
 ~*.lck
+/firmware/build/
+/firmware/sdkconfig.old
+/firmware/**/__pycache__/
+/manufacturing/native-netlist.xml
